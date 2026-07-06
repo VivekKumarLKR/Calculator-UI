@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.outer{
+    background-color: rgb(51, 48, 48);
+    padding: 2%;
+    border-radius: 14%;
+    height: 58vh;
+
+    
+}
+.display-screen{
+    border-radius: 20px;
+    width: 20vw;
+    height: 5vh;
+    margin-bottom: 2vh;
+
+}
+.row{
+    margin-top: 1vh;
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    font-size: 150%;
+    background-color: rgb(153, 144, 144);
+
+}
+button:hover{
+    background-color: rgb(252, 223, 223);
+    font-size: 32px;
+    font-family: 800;
+    text-decoration: solid;
+    color: blue;
+}
+
+.for-color-o{
+    background-color: orange;
+}
+.for-color-lg{
+    background-color: rgb(225, 225, 225);
+}
